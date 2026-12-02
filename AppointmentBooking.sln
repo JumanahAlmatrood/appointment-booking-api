@@ -1,0 +1,57 @@
+
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AppointmentBooking.Domain", "src\AppointmentBooking.Domain\AppointmentBooking.Domain.csproj", "{7CBA06DF-6735-4975-8AAD-EADE43782BDD}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AppointmentBooking.Application", "src\AppointmentBooking.Application\AppointmentBooking.Application.csproj", "{807859B0-0E93-4787-AA0C-B964744E8B14}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AppointmentBooking.Infrastructure", "src\AppointmentBooking.Infrastructure\AppointmentBooking.Infrastructure.csproj", "{9B09299D-B296-40D3-9E76-C1DB2E784581}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AppointmentBooking.Api", "src\AppointmentBooking.Api\AppointmentBooking.Api.csproj", "{9F22B74B-2FA3-4545-8637-68CE38CD1FFC}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AppointmentBooking.Tests", "tests\AppointmentBooking.Tests\AppointmentBooking.Tests.csproj", "{062ECD6D-78F9-4A67-B428-22DFB6ACAEAF}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{1B22D2E5-811F-41B0-B08F-463557329D87}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{06794DBC-3604-474D-8D1C-3C4EDC237C12}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{7CBA06DF-6735-4975-8AAD-EADE43782BDD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7CBA06DF-6735-4975-8AAD-EADE43782BDD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7CBA06DF-6735-4975-8AAD-EADE43782BDD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7CBA06DF-6735-4975-8AAD-EADE43782BDD}.Release|Any CPU.Build.0 = Release|Any CPU
+		{807859B0-0E93-4787-AA0C-B964744E8B14}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{807859B0-0E93-4787-AA0C-B964744E8B14}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{807859B0-0E93-4787-AA0C-B964744E8B14}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{807859B0-0E93-4787-AA0C-B964744E8B14}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9B09299D-B296-40D3-9E76-C1DB2E784581}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9B09299D-B296-40D3-9E76-C1DB2E784581}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9B09299D-B296-40D3-9E76-C1DB2E784581}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9B09299D-B296-40D3-9E76-C1DB2E784581}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9F22B74B-2FA3-4545-8637-68CE38CD1FFC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9F22B74B-2FA3-4545-8637-68CE38CD1FFC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9F22B74B-2FA3-4545-8637-68CE38CD1FFC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9F22B74B-2FA3-4545-8637-68CE38CD1FFC}.Release|Any CPU.Build.0 = Release|Any CPU
+		{062ECD6D-78F9-4A67-B428-22DFB6ACAEAF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{062ECD6D-78F9-4A67-B428-22DFB6ACAEAF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{062ECD6D-78F9-4A67-B428-22DFB6ACAEAF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{062ECD6D-78F9-4A67-B428-22DFB6ACAEAF}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{7CBA06DF-6735-4975-8AAD-EADE43782BDD} = {1B22D2E5-811F-41B0-B08F-463557329D87}
+		{807859B0-0E93-4787-AA0C-B964744E8B14} = {1B22D2E5-811F-41B0-B08F-463557329D87}
+		{9B09299D-B296-40D3-9E76-C1DB2E784581} = {1B22D2E5-811F-41B0-B08F-463557329D87}
+		{9F22B74B-2FA3-4545-8637-68CE38CD1FFC} = {1B22D2E5-811F-41B0-B08F-463557329D87}
+		{062ECD6D-78F9-4A67-B428-22DFB6ACAEAF} = {06794DBC-3604-474D-8D1C-3C4EDC237C12}
+	EndGlobalSection
+EndGlobal
